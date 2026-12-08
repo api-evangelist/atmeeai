@@ -72,15 +72,44 @@ Atmee.ai is a consumer platform for creating and video-calling AI avatars and pe
 
 Everything profiled for Atmee.ai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/atmeeai/](https://apis.io/providers/atmeeai/)** — or go straight to one of the APIs or properties below.
 
+### APIs (2)
+
+- [Atmee.ai API](https://apis.io/apis/atmeeai/atmeeai-api-2/) — API reference for Atmee.ai avatars and related endpoints.
+- [Atmee.ai API](https://apis.io/apis/atmeeai/atmeeai-api/) — Atmee.ai API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's own document.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV1GenerationResponse](https://apis.io/schemas/atmeeai/atmeeai-get-v1-generation-response/)
+- [PostV1AvatarsResponse](https://apis.io/schemas/atmeeai/atmeeai-post-v1-avatars-response/)
+- [PostV1GenerationEnhancementsRequest](https://apis.io/schemas/atmeeai/atmeeai-post-v1-generation-enhancements-request/)
+- [PostV1GenerationEnhancementsResponse](https://apis.io/schemas/atmeeai/atmeeai-post-v1-generation-enhancements-response/)
+- [PostV1GenerationPortraitsResponse](https://apis.io/schemas/atmeeai/atmeeai-post-v1-generation-portraits-response/)
+- [PostV1GenerationVoicesResponse](https://apis.io/schemas/atmeeai/atmeeai-post-v1-generation-voices-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Atmeeai Context](https://apis.io/jsonld/atmeeai/atmeeai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Atmee.ai API Rules](https://apis.io/rules/atmeeai/atmeeai-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Atmeeai Domain Security](https://apis.io/security/atmeeai/atmeeai-domain-security/)
+- [Atmee.ai Authentication](https://apis.io/security/atmeeai/atmeeai-authentication/)
+- [Atmee.ai Domain Security](https://apis.io/security/atmeeai/atmeeai-domain-security/)
 
 ## Where to find this API
 
@@ -88,6 +117,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.atmee.ai)
 - [Documentation](https://www.atmee.ai/docs)
+- [Getting started](https://www.atmee.ai/docs/getting-started/introduction)
+- [API reference](https://www.atmee.ai/docs/api/reference/avatars/getAvatar)
 - [Sign up](https://www.atmee.ai/signup)
 - [Support](https://discord.gg/ujmfxzKHpD)
 - [Blog](https://www.atmee.ai/blog)
@@ -96,7 +127,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 4.4** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 6.5** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -105,7 +136,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 7.1 |
-| Access clarity | 0.0 |
+| Access clarity | 14.9 |
 
 **Agent readiness 0.0** — human-only
 
@@ -130,8 +161,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.5** — AI & Biometrics
+**Regulatory alignment 0.0** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/atmeeai/](https://apis.io/providers/atmeeai/).
 
