@@ -111,6 +111,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Atmee.ai Authentication](https://apis.io/security/atmeeai/atmeeai-authentication/)
 - [Atmee.ai Domain Security](https://apis.io/security/atmeeai/atmeeai-domain-security/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Atmee.ai Plans Pricing](https://apis.io/plans/atmeeai/atmeeai-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -119,6 +125,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://www.atmee.ai/docs)
 - [Getting started](https://www.atmee.ai/docs/getting-started/introduction)
 - [API reference](https://www.atmee.ai/docs/api/reference/avatars/getAvatar)
+- [Pricing](https://www.atmee.ai/pricing)
 - [Sign up](https://www.atmee.ai/signup)
 - [Support](https://discord.gg/ujmfxzKHpD)
 - [Blog](https://www.atmee.ai/blog)
